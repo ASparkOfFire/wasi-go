@@ -6,6 +6,8 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"os"
+	"path/filepath"
 	"syscall"
 
 	"github.com/stealthrocket/wasi-go"
@@ -79,6 +81,7 @@ func (b *Builder) Instantiate(ctx context.Context, runtime wazero.Runtime) (ctxr
 		Raise:              raise,
 		Rand:               rand,
 		Exit:               exit,
+		CustomDNSServer:    b.customDNSServer,
 	}
 	unixSystem.MaxOpenFiles = b.maxOpenFiles
 	unixSystem.MaxOpenDirs = b.maxOpenDirs
@@ -142,6 +145,23 @@ func (b *Builder) Instantiate(ctx context.Context, runtime wazero.Runtime) (ctxr
 			stat.Flags |= wasi.NonBlock
 		}
 		unixSystem.Preopen(unix.FD(stdio.fd), stdio.path, stat)
+	}
+	if b.customDNSServer != "" {
+		fmt.Fprintf(os.Stderr, "Using Custom Resolver: %s\n", b.customDNSServer)
+		tempEtc := "/tmp/myetc"
+		os.MkdirAll(tempEtc, 0755)
+		os.WriteFile(filepath.Join(tempEtc, "resolv.conf"), fmt.Appendf(nil, "nameserver %s\n", b.customDNSServer), 0644)
+
+		fd, err := syscall.Open(tempEtc, syscall.O_DIRECTORY, 0)
+		if err != nil {
+			return ctx, nil, fmt.Errorf("unable to open temp etc: %w", err)
+		}
+
+		unixSystem.Preopen(unix.FD(fd), "/etc", wasi.FDStat{
+			FileType:         wasi.DirectoryType,
+			RightsBase:       wasi.DirectoryRights,
+			RightsInheriting: wasi.DirectoryRights | wasi.FileRights,
+		})
 	}
 
 	for _, m := range b.mounts {

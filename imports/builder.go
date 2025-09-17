@@ -42,6 +42,7 @@ type Builder struct {
 	errors             []error
 	maxOpenFiles       int
 	maxOpenDirs        int
+	customDNSServer    string
 }
 
 // NewBuilder creates a Builder.
@@ -231,5 +232,12 @@ func (b *Builder) WithMaxOpenFiles(n int) *Builder {
 // be opened by the guest module.
 func (b *Builder) WithMaxOpenDirs(n int) *Builder {
 	b.maxOpenDirs = n
+	return b
+}
+
+// WithCustomDNSServer sets the DNS server to use for name resolution.
+// The address should be in the format "host:port".
+func (b *Builder) WithCustomDNSServer(addr string) *Builder {
+	b.customDNSServer = addr
 	return b
 }

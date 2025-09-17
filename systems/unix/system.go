@@ -59,6 +59,8 @@ type System struct {
 	mutex sync.Mutex
 	wake  [2]*os.File
 	shut  atomic.Bool
+
+	CustomDNSServer string
 }
 
 var _ wasi.System = (*System)(nil)
