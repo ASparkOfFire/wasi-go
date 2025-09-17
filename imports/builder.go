@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	"io"
+	"net"
 	"strings"
 	"time"
 
@@ -236,8 +237,14 @@ func (b *Builder) WithMaxOpenDirs(n int) *Builder {
 }
 
 // WithCustomDNSServer sets the DNS server to use for name resolution.
-// The address should be in the format "host:port".
 func (b *Builder) WithCustomDNSServer(addr string) *Builder {
-	b.customDNSServer = addr
+	// Try to split address into host and port
+	host, _, err := net.SplitHostPort(addr)
+	if err != nil {
+		// If no port is present, use addr directly
+		// But also trim brackets if it's an IPv6 literal
+		host = strings.Trim(addr, "[]")
+	}
+	b.customDNSServer = host
 	return b
 }
