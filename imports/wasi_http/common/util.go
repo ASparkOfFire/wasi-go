@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 func Malloc(ctx context.Context, m api.Module, size uint32) (uint32, error) {

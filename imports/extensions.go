@@ -1,8 +1,8 @@
 package imports
 
 import (
-	"github.com/stealthrocket/wasi-go/imports/wasi_snapshot_preview1"
-	"github.com/tetratelabs/wazero"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_snapshot_preview1"
+	"github.com/ASparkOfFire/wazero"
 )
 
 // DetectExtensions detects extensions to WASI preview 1.

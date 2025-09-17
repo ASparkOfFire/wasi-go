@@ -6,11 +6,11 @@ import (
 	"io"
 	"unsafe"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wazergo"
-	. "github.com/stealthrocket/wazergo/types"
-	"github.com/stealthrocket/wazergo/wasm"
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wazergo"
+	. "github.com/ASparkOfFire/wazergo/types"
+	"github.com/ASparkOfFire/wazergo/wasm"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 // WasmEdgeV1 is the original WasmEdge sockets extension to WASI preview 1.

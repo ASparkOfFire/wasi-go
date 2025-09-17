@@ -10,11 +10,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wasi-go/imports/wasi_snapshot_preview1"
-	"github.com/stealthrocket/wazergo"
-	"github.com/tetratelabs/wazero"
-	"github.com/tetratelabs/wazero/sys"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_snapshot_preview1"
+	"github.com/ASparkOfFire/wazergo"
+	"github.com/ASparkOfFire/wazero"
+	"github.com/ASparkOfFire/wazero/sys"
 )
 
 // TestConfig carries the configuration used to create systems to run the test

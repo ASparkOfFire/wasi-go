@@ -12,10 +12,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wasi-go/imports"
-	"github.com/tetratelabs/wazero"
-	"github.com/tetratelabs/wazero/sys"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wasi-go/imports"
+	"github.com/ASparkOfFire/wazero"
+	"github.com/ASparkOfFire/wazero/sys"
 )
 
 type handler struct {

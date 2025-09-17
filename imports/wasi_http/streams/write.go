@@ -5,7 +5,7 @@ import (
 	"encoding/binary"
 	"log"
 
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 func (s *Streams) writeStreamFn(_ context.Context, mod api.Module, stream, ptr, l, result_ptr uint32) {

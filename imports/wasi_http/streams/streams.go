@@ -7,7 +7,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/tetratelabs/wazero"
+	"github.com/ASparkOfFire/wazero"
 )
 
 const ModuleName = "streams"

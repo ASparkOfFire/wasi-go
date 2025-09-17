@@ -10,13 +10,13 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wasi-go/imports/wasi_snapshot_preview1"
-	"github.com/stealthrocket/wasi-go/internal/descriptor"
-	"github.com/stealthrocket/wasi-go/internal/sockets"
-	"github.com/stealthrocket/wasi-go/systems/unix"
-	"github.com/stealthrocket/wazergo"
-	"github.com/tetratelabs/wazero"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_snapshot_preview1"
+	"github.com/ASparkOfFire/wasi-go/internal/descriptor"
+	"github.com/ASparkOfFire/wasi-go/internal/sockets"
+	"github.com/ASparkOfFire/wasi-go/systems/unix"
+	"github.com/ASparkOfFire/wazergo"
+	"github.com/ASparkOfFire/wazero"
 )
 
 // Instantiate compiles and instantiates the WASI module and binds it to

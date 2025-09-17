@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/tetratelabs/wazero/sys"
+	"github.com/ASparkOfFire/wazero/sys"
 )
 
 const (

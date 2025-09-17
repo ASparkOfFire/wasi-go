@@ -4,12 +4,12 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/default_http"
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/server"
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/streams"
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/types"
-	"github.com/tetratelabs/wazero"
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/default_http"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/server"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/streams"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/types"
+	"github.com/ASparkOfFire/wazero"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 type WasiHTTP struct {

@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/tetratelabs/wazero/sys"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wazero/sys"
 )
 
 var proc = testSuite{

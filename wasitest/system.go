@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/stealthrocket/wasi-go"
+	"github.com/ASparkOfFire/wasi-go"
 	"golang.org/x/exp/maps"
 )
 

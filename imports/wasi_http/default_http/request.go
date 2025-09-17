@@ -4,8 +4,8 @@ import (
 	"context"
 	"log"
 
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/types"
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/types"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 type Handler struct {

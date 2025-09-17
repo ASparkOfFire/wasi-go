@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/common"
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/streams"
-	"github.com/tetratelabs/wazero"
-	"github.com/tetratelabs/wazero/api"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/common"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/streams"
+	"github.com/ASparkOfFire/wazero"
+	"github.com/ASparkOfFire/wazero/api"
 )
 
 const ModuleName = "types"

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/tetratelabs/wazero"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wazero"
 )
 
 func (b *Builder) Instantiate(ctx context.Context, _ wazero.Runtime) (context.Context, wasi.System, error) {

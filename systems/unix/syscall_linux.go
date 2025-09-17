@@ -3,7 +3,7 @@ package unix
 import (
 	"unsafe"
 
-	"github.com/stealthrocket/wasi-go"
+	"github.com/ASparkOfFire/wasi-go"
 	"golang.org/x/sys/unix"
 )
 

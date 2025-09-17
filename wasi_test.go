@@ -9,7 +9,7 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/stealthrocket/wazergo/types"
+	"github.com/ASparkOfFire/wazergo/types"
 )
 
 func TestErrors(t *testing.T) {
