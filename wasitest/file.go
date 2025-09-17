@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/stealthrocket/wasi-go"
+	"github.com/ASparkOfFire/wasi-go"
 )
 
 var file = testSuite{

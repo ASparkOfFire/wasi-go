@@ -13,7 +13,7 @@
 #
 # To use the script, first ensure wasirun is installed and available in $PATH:
 #
-#   $ go install github.com/stealthrocket/wasi-go/cmd/wasirun@latest
+#   $ go install github.com/ASparkOfFire/wasi-go/cmd/wasirun@latest
 #
 # Then, add the directory this script resides in to your $PATH:
 #

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stealthrocket/wasi-go"
+	"github.com/ASparkOfFire/wasi-go"
 )
 
 var (

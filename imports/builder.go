@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wasi-go/imports/wasi_snapshot_preview1"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_snapshot_preview1"
 	"github.com/tetratelabs/wazero"
 )
 

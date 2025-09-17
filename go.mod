@@ -1,4 +1,4 @@
-module github.com/stealthrocket/wasi-go
+module github.com/ASparkOfFire/wasi-go
 
 go 1.21
 

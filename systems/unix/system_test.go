@@ -13,9 +13,9 @@ import (
 	"testing/fstest"
 	"time"
 
-	"github.com/stealthrocket/wasi-go"
-	"github.com/stealthrocket/wasi-go/systems/unix"
-	"github.com/stealthrocket/wasi-go/wasitest"
+	"github.com/ASparkOfFire/wasi-go"
+	"github.com/ASparkOfFire/wasi-go/systems/unix"
+	"github.com/ASparkOfFire/wasi-go/wasitest"
 	"github.com/tetratelabs/wazero/sys"
 	sysunix "golang.org/x/sys/unix"
 )

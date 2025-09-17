@@ -5,7 +5,7 @@ import (
 	"encoding/binary"
 	"log"
 
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/common"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/common"
 	"github.com/tetratelabs/wazero/api"
 )
 

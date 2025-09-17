@@ -3,7 +3,7 @@ package default_http
 import (
 	"context"
 
-	"github.com/stealthrocket/wasi-go/imports/wasi_http/types"
+	"github.com/ASparkOfFire/wasi-go/imports/wasi_http/types"
 	"github.com/tetratelabs/wazero"
 )
 

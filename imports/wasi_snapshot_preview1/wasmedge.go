@@ -6,7 +6,7 @@ import (
 	"io"
 	"unsafe"
 
-	"github.com/stealthrocket/wasi-go"
+	"github.com/ASparkOfFire/wasi-go"
 	"github.com/stealthrocket/wazergo"
 	. "github.com/stealthrocket/wazergo/types"
 	"github.com/stealthrocket/wazergo/wasm"
